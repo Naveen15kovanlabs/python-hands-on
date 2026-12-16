@@ -1,7 +1,7 @@
 ﻿employees = ["Arun", "Priya", "Rahul", "Meena"]
 
 employees.append("Kumar")
-employees.insert(1, "Divya")
+employees.insert(0, "Divya")
 
 print("Employees:", employees)
 print("First Employee:", employees[0])

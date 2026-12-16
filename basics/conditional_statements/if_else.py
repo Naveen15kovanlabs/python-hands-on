@@ -1,5 +1,5 @@
-﻿account_balance = 4500
-withdrawal_amount = 3000
+﻿account_balance = int(input("enter your account balance: "))
+withdrawal_amount =int(input("enter the amount you want to withdraw: "))
 
 if withdrawal_amount <= account_balance:
     account_balance -= withdrawal_amount
