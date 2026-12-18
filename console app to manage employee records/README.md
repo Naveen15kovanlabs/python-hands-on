@@ -2,6 +2,12 @@
 
 PeopleDesk is a Python desktop app for maintaining an employee directory. The CustomTkinter interface lets you manage records and see how employees are distributed across departments. Records persist between launches in [employees.json](employees.json).
 
+[![PeopleDesk screenshot 893](screenshots/Screenshot%20%28893%29.png)](https://github.com/Naveen15kovanlabs/python-hands-on/blob/74083ed5b6f610136b2bf44c99576f04177117f6/console%20app%20to%20manage%20employee%20records/screenshots/Screenshot%20%28893%29.png)
+
+[![PeopleDesk screenshot 894](screenshots/Screenshot%20%28894%29.png)](https://github.com/Naveen15kovanlabs/python-hands-on/blob/74083ed5b6f610136b2bf44c99576f04177117f6/console%20app%20to%20manage%20employee%20records/screenshots/Screenshot%20%28894%29.png)
+
+[![PeopleDesk screenshot 895](screenshots/Screenshot%20%28895%29.png)](https://github.com/Naveen15kovanlabs/python-hands-on/blob/74083ed5b6f610136b2bf44c99576f04177117f6/console%20app%20to%20manage%20employee%20records/screenshots/Screenshot%20%28895%29.png)
+
 ## Run in PowerShell
 
 Open a PowerShell terminal at the root of the `python-hands-on` project. For the first launch, run the following commands.
