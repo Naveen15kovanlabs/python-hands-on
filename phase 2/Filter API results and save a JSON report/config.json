@@ -1,0 +1,14 @@
+﻿{
+    "api": {
+        "url": "https://jsonplaceholder.typicode.com/users",
+        "timeout": 15,
+        "max_retries": 3
+    },
+    "filters": {
+        "city": "Wisokyburgh"
+    },
+    "report": {
+        "output_directory": "output",
+        "filename": "api_report.json"
+    }
+}

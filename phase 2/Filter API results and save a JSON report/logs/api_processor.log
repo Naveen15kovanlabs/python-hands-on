@@ -1,0 +1,16 @@
+2026-12-23 02:36:54,118 | INFO | API Response Processing started
+2026-12-23 02:36:54,118 | INFO | Connecting to API: https://jsonplaceholder.typicode.com/users
+2026-12-23 02:36:54,446 | INFO | Retrieved 10 records
+2026-12-23 02:36:54,452 | INFO | Validation: 10 valid, 0 invalid
+2026-12-23 02:36:54,452 | INFO | Filtering completed: 1 matching records
+2026-12-23 02:36:54,454 | INFO | JSON report saved: E:\Kovan Labs\python-hands-on\phase 2\Filter API results and save a JSON report\output\api_report.json
+2026-12-23 02:36:54,454 | INFO | Processing completed successfully
+2026-12-23 02:36:54,454 | INFO | Report location: E:\Kovan Labs\python-hands-on\phase 2\Filter API results and save a JSON report\output\api_report.json
+2026-12-23 02:38:34,378 | INFO | API Response Processing started
+2026-12-23 02:38:34,380 | INFO | Connecting to API: https://jsonplaceholder.typicode.com/users
+2026-12-23 02:38:34,662 | INFO | Retrieved 10 records
+2026-12-23 02:38:34,666 | INFO | Validation: 10 valid, 0 invalid
+2026-12-23 02:38:34,666 | INFO | Filtering completed: 1 matching records
+2026-12-23 02:38:34,666 | INFO | JSON report saved: E:\Kovan Labs\python-hands-on\phase 2\Filter API results and save a JSON report\output\api_report.json
+2026-12-23 02:38:34,666 | INFO | Processing completed successfully
+2026-12-23 02:38:34,666 | INFO | Report location: E:\Kovan Labs\python-hands-on\phase 2\Filter API results and save a JSON report\output\api_report.json
