@@ -1,0 +1,18 @@
+﻿{
+    "api": {
+        "base_url": "https://dummyjson.com/users",
+        "page_limit": 100,
+        "timeout": 20,
+        "max_retries": 3
+    },
+    "database": {
+        "path": "data/api_records.db"
+    },
+    "logging": {
+        "path": "logs/sync.log",
+        "level": "INFO"
+    },
+    "reporting": {
+        "directory": "output"
+    }
+}
