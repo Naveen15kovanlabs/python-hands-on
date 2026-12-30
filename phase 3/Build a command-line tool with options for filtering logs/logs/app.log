@@ -1,0 +1,9 @@
+﻿2026-12-30 09:00:00 | INFO | Application started successfully
+2026-12-30 09:05:12 | DEBUG | Loading application configuration
+2026-12-30 09:10:25 | WARNING | Database connection is slow
+2026-12-30 09:15:40 | ERROR | Database connection failed
+2026-12-30 09:20:10 | INFO | User authentication successful
+2026-12-30 09:25:30 | ERROR | Failed to process payment
+2026-12-30 09:30:00 | CRITICAL | Application service unavailable
+2026-12-30 10:00:00 | INFO | Health check completed
+2026-12-29 16:30:00 | ERROR | Previous database timeout
