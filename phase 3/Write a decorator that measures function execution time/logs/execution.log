@@ -1,0 +1,35 @@
+2026-12-30 11:43:51,234 | ERROR | Function divide failed
+Traceback (most recent call last):
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\execution_timer.py", line 22, in wrapper
+    result = func(*args, **kwargs)
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\test_execution_timer.py", line 16, in divide
+    return a / b
+ZeroDivisionError: division by zero
+2026-12-30 11:43:51,237 | INFO | divide | FAILED | 0.067380 seconds
+2026-12-30 11:43:51,291 | INFO | divide | SUCCESS | 0.050739 seconds
+2026-12-30 11:43:51,316 | INFO | process_data returned: 45
+2026-12-30 11:43:51,317 | INFO | process_data | SUCCESS | 0.022297 seconds
+2026-12-30 11:44:48,677 | ERROR | Function divide failed
+Traceback (most recent call last):
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\execution_timer.py", line 22, in wrapper
+    result = func(*args, **kwargs)
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\test_execution_timer.py", line 16, in divide
+    return a / b
+ZeroDivisionError: division by zero
+2026-12-30 11:44:48,691 | INFO | divide | FAILED | 0.070758 seconds
+2026-12-30 11:44:48,782 | INFO | divide | SUCCESS | 0.073604 seconds
+2026-12-30 11:44:48,812 | INFO | process_data returned: 45
+2026-12-30 11:44:48,812 | INFO | process_data | SUCCESS | 0.022263 seconds
+2026-12-30 11:45:23,073 | ERROR | Function divide failed
+Traceback (most recent call last):
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\execution_timer.py", line 22, in wrapper
+    result = func(*args, **kwargs)
+  File "E:\Kovan Labs\python-hands-on\phase 3\Write a decorator that measures function execution time\test_execution_timer.py", line 16, in divide
+    return a / b
+ZeroDivisionError: division by zero
+2026-12-30 11:45:23,074 | INFO | divide | FAILED | 0.056109 seconds
+2026-12-30 11:45:23,129 | INFO | divide | SUCCESS | 0.053780 seconds
+2026-12-30 11:45:23,196 | INFO | divide | SUCCESS | 0.065451 seconds
+2026-12-30 11:45:23,249 | INFO | divide | SUCCESS | 0.051631 seconds
+2026-12-30 11:45:23,278 | INFO | process_data returned: 45
+2026-12-30 11:45:23,278 | INFO | process_data | SUCCESS | 0.023918 seconds
