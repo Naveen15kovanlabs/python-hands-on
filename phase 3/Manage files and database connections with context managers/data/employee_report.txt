@@ -1,0 +1,2 @@
+Employee Management Report
+Generated using Python context managers.
